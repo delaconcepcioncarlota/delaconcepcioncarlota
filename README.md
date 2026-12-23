@@ -8,7 +8,7 @@ I am a Master's student with a strong quantitative and computational background 
 ## Featured Projects
 
 ### 📊 [PROA tool](https://github.com/delaconcepcioncarlota/TFM_MUUBC_CdlCR)
-*Open-Source R Tool for Functional Interpretation*
+*Open-Source R Tool for Functional Interpretation of Proteomics Data*
 - Automated enrichment analysis
 - Automated ortholog search
 - Rescue of significant proteins with no associated terms

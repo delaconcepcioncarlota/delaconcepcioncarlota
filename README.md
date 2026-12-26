@@ -3,7 +3,7 @@
 **Biotechnologist | Bioinformatician**  
 *Python | R | Proteomics*
 
-I am a Master's student with a strong quantitative and computational background in Biotechnology (Universidad Pública de Navarra) and Bioinformatics (Universidad Autónoma de Madrid). I specialize in building end-to-end data pipelines and designing modular software architectures. I am currently developing an R tool to automate the functional interpretation of proteomics data.
+I am a Master's student with a strong quantitative and computational background in Biotechnology (Universidad Pública de Navarra) and Bioinformatics (Universidad Autónoma de Madrid). I am currently developing an R tool to automate the functional interpretation of proteomics data.
 
 ## Featured Projects
 
